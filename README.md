@@ -1,6 +1,6 @@
-# 🤖 Local AI Chatbot with LangChain, Ollama (Llama 2) & Streamlit
+# 🤖 Local AI Chatbot with LangChain, Ollama (Llama 3.2) & Streamlit
 
-An interactive, privacy-focused AI chatbot built with **Python**, **LangChain**, **Ollama (Llama 2)**, and **Streamlit**. This application runs Large Language Models (LLMs) completely locally on your machine—requiring no paid API keys or external cloud dependencies.
+An interactive, privacy-focused AI chatbot built with **Python**, **LangChain**, **Ollama (Llama 3.2)**, and **Streamlit**. This application runs Large Language Models (LLMs) completely locally on your machine—requiring no paid API keys or external cloud dependencies.
 
 ---
 
@@ -24,6 +24,6 @@ An interactive, privacy-focused AI chatbot built with **Python**, **LangChain**,
 
 1. **Install Python:** Make sure Python 3.9 or higher is installed on your system.
 2. **Install Ollama:** Download and install Ollama from [ollama.com](https://ollama.com/download).
-3. **Pull the Llama 2 Model:** Open your terminal and download the Llama 2 model locally:
+3. **Pull the Llama 3.2 Model:** Open your terminal and download the Llama 3.2 model locally:
    ```bash
-   ollama pull llama2
+   ollama pull llama3.2
